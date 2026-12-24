@@ -531,6 +531,92 @@ html:not(.gs) .stg:not(.in)>*{translate:0 24px}
 </style>
 
 <style id="no-sticky-ad">.dock{display:none!important}</style>
+<style data-polish>
+/* phone first: a sewing box. linen cloth, paper notes, needle and thread */
+:root{--or:#CB4414;--linen:url(media/tx-linen.webp);--pap:url(media/tx-paper.webp);--thr:#2F62A8;--out:cubic-bezier(.22,1,.36,1)}
+.hero,.s-cr{background:var(--linen) 0 0/256px,var(--cr)}
+.s-or{background:var(--linen) 0 0/256px,var(--or)}
+.s-yl{background:var(--linen) 0 0/256px,var(--yl)}
+.s-wall{background-image:var(--linen),repeating-linear-gradient(90deg,transparent 0 13px,#ead8b9 13px 14px);background-size:256px,auto}
+.band{background:var(--linen) 0 0/256px,var(--yl)}
+.note>.np{background:var(--pap) 0 0/256px,var(--note)}
+.note.w>.np,.letter .np,.qz .np{background:var(--pap) 0 0/256px,#FFFBF2}
+.note.y>.np{background:var(--pap) 0 0/256px,#FFD98F}
+.pol,.suf,.cr{background-image:var(--pap);background-size:256px}
+.gp{background-image:var(--linen)!important;background-size:256px!important}
+/* hem: one row of stitches along the top of every cloth */
+.s-or>.wrap::before,.s-yl>.wrap::before,.s-wall>.wrap::before{content:"";position:absolute;left:-50vw;right:-50vw;top:calc(var(--hem,84px)*-1);height:3px;background:repeating-linear-gradient(90deg,#fff9 0 12px,transparent 12px 20px);pointer-events:none}
+.s-yl>.wrap::before,.s-wall>.wrap::before{background:repeating-linear-gradient(90deg,#8d2c1466 0 12px,transparent 12px 20px)}
+/* type */
+.h2,.hero .sub{text-wrap:balance}
+.lede{font-size:16.5px;max-width:40ch;text-wrap:pretty}
+.s-or .lede,.s-nt .lede{opacity:1}
+.eyebrow{font-size:12.5px;letter-spacing:.12em;opacity:1}
+.note>.np,.sitem .note .np{font-size:15px}
+.kid p,.kid li{font-size:15.5px}.kid .nm small,.kid .uml,.ut .sg,.ut .why,.fn .q small,.letter .pairs small,.cr .ct small,.suf .eg,.stop span,.qh,.fcb small,.fcf small{font-size:13px}
+.kid li em,.chipw em,.letter .pairs em,.wchip em,.plpop b{color:#B5330C}
+.fn .q,.cr .ct{font-size:15px}.env .lt{font-size:12px}
+.nw{white-space:nowrap}
+/* touch */
+.btn{min-height:48px;transition:scale .18s var(--out),translate .18s var(--out),background .2s}
+.btn:active,.eb:active,.ut:active,.env:active,.fc:active,.stop:active{scale:.97}
+.topbar .tag{min-height:44px;font-size:13px}
+.say,.kid li .say,.chipw .say{width:44px;height:44px;font-size:17px}
+.rbtn{width:48px;height:48px}
+.chipw{padding:4px 4px 4px 16px}
+:where(a,button,[tabindex]):focus-visible{outline:3px solid var(--thr);outline-offset:3px}
+@media (hover:hover){.btn:hover{translate:0 -2px}.say:hover{background:var(--or);color:#fff}.stop:hover .dot{rotate:14deg}.stop .dot{transition:rotate .3s var(--out)}.qo button:not(:disabled):hover{background:#FFEFD0}}
+/* repairs: umlaut buttons sit on the letter */
+.uv .dots{width:.46em;margin-left:-.23em;top:-.1em}
+.uv .dots svg{width:.2em;height:.2em}
+.ut .np{padding-top:20px}.ut .pw{margin-top:14px}
+#cheat>.dec,#cheat .flw{z-index:0}
+.sitem .note{margin-top:0}
+/* photos */
+.pol{padding-bottom:2px}
+.ph-pol{position:absolute;left:10px;top:10px;width:calc(100% - 20px);height:auto;aspect-ratio:1;object-fit:cover;filter:sepia(.18) saturate(1.1)}
+.pol .pin{z-index:4;background:var(--pap) 0 0/128px,#f3e3c4d9;height:24px;width:64px;margin-left:-32px;top:-13px}
+.patch{display:block;width:128px;height:128px;margin:0 auto 18px;rotate:-5deg;padding:9px;position:relative;background:var(--linen) 0 0/128px,#2F5E5A;clip-path:polygon(2% 4%,20% 0,42% 3%,63% 1%,97% 2%,100% 26%,97% 48%,99% 73%,97% 98%,72% 97%,49% 100%,24% 97%,3% 99%,0 71%,3% 47%,1% 25%)}
+.patch img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.patch::after{content:"";position:absolute;inset:5px;border:2px dashed #F6EAD5;border-radius:4px}
+/* route: buttons sewn on by a running needle */
+.rt .thread{display:none}
+.rt-scroll{overflow:visible;margin:26px 0 0;padding:0}
+.rt{width:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 0}
+.stop{width:auto;z-index:1}.stop .dot,.stop .dot svg.k{width:64px;height:64px;--s:64px}
+.stop span:not(.dot):not(.brush){padding:2px 5px;margin-top:6px;border-radius:8px;background:var(--linen) 0 0/256px,var(--yl)}
+.sew{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
+.sew .ln{fill:none;stroke:#8d2c14;stroke-width:3.5;stroke-dasharray:11 8;stroke-linecap:round}
+.sew .ghost0{opacity:.22}
+.ndl{z-index:3}
+/* the ending is stitched to the word */
+.stitch{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:7}
+.stitch .st{fill:none;stroke:var(--thr);stroke-width:3.5;stroke-linecap:round}
+.wcard .np{min-height:176px;padding-bottom:26px}
+.wcard .wru{margin-top:22px}
+@media (min-width:760px){
+  .rt{display:flex;justify-content:center;gap:6px}
+  .stop{width:96px}.stop .dot,.stop .dot svg.k{width:76px;height:76px;--s:76px}
+  .sitem .note{margin:10px 10px 0}
+  .lede{max-width:46ch}
+  .patch{width:170px;height:170px}
+}
+@media (max-width:759px){
+  .hero{padding-top:66px;padding-bottom:140px}
+  .hero .cta-row .btn{flex:1 1 40%}
+  .sitem,.sitem:nth-child(even){grid-template-columns:42% 1fr;gap:8px}
+  .sitem:nth-child(even){grid-template-columns:1fr 42%}
+  .sitem .note .np{padding:14px 13px}
+  #cheat .flw{--s:72px!important}
+}
+.uv .dots{width:.54em;margin-left:-.27em}.uv .dots svg{width:.24em;height:.24em}
+.h2 .ylc,.h2 .ink{display:inline-block}
+footer,.foot{padding-bottom:28px}
+.rt{margin-inline:-4px}
+.out-pol{width:176px;margin:0 auto 26px;padding:10px 10px 26px;rotate:4deg}
+.out-pol img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.track>span{flex:none}
+</style>
 </head>
 <body>
 
@@ -712,7 +798,7 @@ html:not(.gs) .stg:not(.in)>*{translate:0 24px}
             <ellipse cx="62" cy="68" rx="21" ry="15" fill="#B96A2B"/><ellipse cx="61" cy="63" rx="17" ry="10" fill="#E9A85A"/><path d="M49 64q12-8 26 0" stroke="#8a4e1c" stroke-width="2" fill="none" stroke-linecap="round"/>
             <g fill="#FFF3D6"><ellipse cx="32" cy="46" rx="1.6" ry=".9"/><ellipse cx="40" cy="47" rx="1.6" ry=".9"/><ellipse cx="58" cy="59" rx="1.6" ry=".9"/><ellipse cx="66" cy="58" rx="1.6" ry=".9"/></g>
             <ellipse cx="30" cy="45" rx="6" ry="2.5" fill="#fff" fill-opacity=".35"/></svg></span>
-          <figcaption>Spar, 7:40</figcaption></figure>
+          <img class="ph-pol" src="media/ph-rolls.webp" width="480" height="480" alt="" aria-hidden="true" loading="lazy" decoding="async"><figcaption>Spar, 7:40</figcaption></figure>
         <div class="note" style="--r:3deg"><div class="np">Первая неделя в Австрии. Иду в Spar за завтраком. Всю дорогу репетирую фразу. Захожу и уверенно говорю: <b>Zwei Brötchens, bitte.</b></div></div>
       </div>
       <div class="sitem rv">
@@ -720,7 +806,7 @@ html:not(.gs) .stg:not(.in)>*{translate:0 24px}
           <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#5A8ED2"/><path d="M24 10h52v76l-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4z" fill="#FFFDF6"/>
             <text x="50" y="24" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9" fill="#2B211B">SPAR</text>
             <path d="M30 30h40" stroke="#2B211B" stroke-dasharray="2 2" stroke-width=".8"/>
-            <text x="29" y="42" font-family="Inter,sans-serif" font-size="5.4" fill="#2B211B">2× Brötchen</text><text x="70" y="42" text-anchor="end" font-family="Inter,sans-serif" font-size="6.2" fill="#2B211B">0,90</text>
+            <text x="29" y="42" font-family="Inter,sans-serif" font-size="5.4" textLength="25" lengthAdjust="spacingAndGlyphs" fill="#2B211B">2× Brötchen</text><text x="70" y="42" text-anchor="end" font-family="Inter,sans-serif" font-size="6.2" fill="#2B211B">0,90</text>
             <text x="30" y="58" font-family="Marck Script,cursive" font-size="10" fill="#2B211B">Brötchen<tspan fill="#D8451B">s</tspan></text><path d="M64 51l6 7M70 51l-6 7" stroke="#D8451B" stroke-width="1.6" stroke-linecap="round"/>
             <path d="M30 66h40" stroke="#2B211B" stroke-dasharray="2 2" stroke-width=".8"/>
             <text x="30" y="76" font-family="Inter,sans-serif" font-weight="700" font-size="6.2" fill="#2B211B">SUMME</text><text x="70" y="76" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="6.2" fill="#2B211B">0,90</text></svg></span>
@@ -752,6 +838,7 @@ html:not(.gs) .stg:not(.in)>*{translate:0 24px}
 <section class="s-yl" id="route">
   <div class="wrap">
     <p class="eyebrow"><svg class="ic"><use href="#i-route"/></svg>Маршрут · 10 остановок</p>
+    <span class="patch" aria-hidden="true"><img src="media/ph-thread.webp" width="420" height="420" alt="" loading="lazy" decoding="async"></span>
     <h2 class="brush h2 c red mega">Пришиваем по одной пуговице</h2>
     <p class="lede c">Иди по порядку. Каждая остановка держится на предыдущей. Тапни, чтобы прыгнуть.</p>
     <div class="rt-scroll"><div class="rt">
@@ -1624,7 +1711,7 @@ function plInit(){
           .to(b, d.e ? {scale:.92, duration:.15, yoyo:true, repeat:1} : {scale:1.6, opacity:0, duration:.25})
           .to(b, {x:0, y:0, rotation:0, scale:1, opacity:1, duration:.9, ease:'power2.inOut'}, '+=.55');
     }
-    function play(){ clearInterval(auto); setD(0, true); var k = 0; auto = setInterval(function(){ k++; if(k >= D.length){ clearInterval(auto); return; } setD(k, true); }, 3800); }
+    function play(){ clearInterval(auto); setD(0, true); var k = 0; auto = setInterval(function(){ k++; if(k >= D.length){ clearInterval(auto); return; } setD(k, true); }, 5400); }
     $('#dNext').onclick = function(){ clearInterval(auto); setD(cur+1, true); };
     $('#dPrev').onclick = function(){ clearInterval(auto); setD(cur-1, true); };
     $('#dReplay').onclick = play;
@@ -1934,5 +2021,82 @@ function plInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', plInit); else plInit();
 </script>
 
+<script data-polish>
+(function(){
+  /* objects of the room are svg groups: give them click() like html buttons */
+  if(!SVGElement.prototype.click) SVGElement.prototype.click=function(){this.dispatchEvent(new MouseEvent('click',{bubbles:true}))};
+  function go(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var G=window.gsap, ST=window.ScrollTrigger, calm=matchMedia('(prefers-reduced-motion: reduce)').matches, A=G&&!calm, NS='http://www.w3.org/2000/svg';
+  function mk(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+  function needle(p){var g=mk('g',{'class':'ndl'},p);
+    mk('path',{d:'M0 0L-40 -4.5C-49 -5.4 -54 -3.4 -54 0C-54 3.4 -49 5.4 -40 4.5Z',fill:'#D9DEE6',stroke:'#4a5260','stroke-width':1.2},g);
+    mk('path',{d:'M-49 0L-40 0',stroke:'#4a5260','stroke-width':2.4,'stroke-linecap':'round'},g);mk('path',{d:'M-36 -2L-6 -.6',stroke:'#fff','stroke-width':1.3},g);return g}
+
+  /* endings like "-chen" never break after the hyphen */
+  (function(){
+    var w=document.createTreeWalker($('main'),NodeFilter.SHOW_TEXT),L=[],n,re=/-\(?[a-zäöü]+\)?[a-z]*(?![\w])/;
+    while((n=w.nextNode())) if(!n.parentElement.closest('script,.brush:not(.sx),.nw,svg,button')&&/(^|[\s(])-\(?[a-zäöüß]/.test(n.data)) L.push(n);
+    L.forEach(function(t){
+      var f=document.createDocumentFragment(),parts=t.data.split(/((?:^|(?<=[\s(]))-\(?[a-zäöüß]+\)?[a-z]*[,.:;]?)/);
+      parts.forEach(function(s,i){ if(!s)return; if(i%2){var b=document.createElement('span');b.className='nw';b.textContent=s;f.appendChild(b)} else f.appendChild(document.createTextNode(s)) });
+      t.parentNode.replaceChild(f,t);
+    });
+  })();
+
+  /* 1. route: thread runs through every button, needle leads while scrolling */
+  (function(){
+    var rt=$('.rt'); if(!rt) return;
+    var svg=mk('svg',{'class':'sew','aria-hidden':'true'}); rt.insertBefore(svg,rt.firstChild);
+    var d0=mk('defs',{},svg), m=mk('mask',{id:'sewMask',maskUnits:'userSpaceOnUse',x:-40,y:-40,width:3000,height:3000},d0), mp=mk('path',{fill:'none',stroke:'#fff','stroke-width':16},m);
+    var gh=mk('path',{'class':'ln ghost0'},svg), ln=mk('path',{'class':'ln',mask:'url(#sewMask)'},svg);
+    var top=mk('svg',{'class':'sew ndl','aria-hidden':'true'},rt), nd=needle(top), L=0, st={p:calm||!G?1:0};
+    function lay(){
+      var b=rt.getBoundingClientRect(), P=$$('.dot',rt).map(function(e){var x=e.offsetLeft,y=e.offsetTop,s=e.offsetParent; x+=s.offsetLeft;y+=s.offsetTop;return [x+e.offsetWidth/2,y+e.offsetHeight/2]});
+      var d='M'+(P[0][0]-34)+' '+(P[0][1]+26)+' Q'+(P[0][0]-20)+' '+P[0][1]+' '+P[0];
+      for(var i=1;i<P.length;i++){var a=P[i-1],c=P[i]; if(Math.abs(c[1]-a[1])<4) d+=' Q'+(a[0]+c[0])/2+' '+(a[1]+(i%2?9:-9))+' '+c; else d+=' C'+(b.width+26)+' '+(a[1]+30)+' '+(b.width*.6)+' '+((a[1]+c[1])/2+18)+' '+b.width/2+' '+(a[1]+c[1])/2+' S-26 '+(c[1]-30)+' '+c}
+      var z=P[P.length-1]; d+=' q40 26 86 -6';
+      [mp,gh,ln].forEach(function(p){p.setAttribute('d',d)}); L=mp.getTotalLength(); mp.style.strokeDasharray=L; put();
+    }
+    function put(){ mp.style.strokeDashoffset=L*(1-st.p); var a=mp.getPointAtLength(L*st.p), q=mp.getPointAtLength(Math.max(0,L*st.p-4)), z=mp.getPointAtLength(4);
+      if(st.p<.01){q=mp.getPointAtLength(0);a=z}
+      nd.setAttribute('transform','translate('+a.x+' '+a.y+') rotate('+Math.atan2(a.y-q.y,a.x-q.x)*57.3+')'); }
+    lay(); addEventListener('resize',lay); if(document.fonts) document.fonts.ready.then(lay);
+    if(A&&ST) G.to(st,{p:1,ease:'none',onUpdate:put,scrollTrigger:{trigger:rt,start:'top 82%',end:'bottom 62%',scrub:.6}});
+  })();
+
+  /* 2. core rule: needle stitches the ending to the noun, both words share one thread */
+  (function(){
+    var card=$('.wcard'), end=$('#dEnd'), stem=$('#dStem'); if(!card||!end) return;
+    var svg=mk('svg',{'class':'stitch','aria-hidden':'true'},card), g=mk('g',{},svg), nd=needle(svg), tl=null; nd.style.display='none';
+    function clear(){ if(tl){tl.kill();tl=null} g.innerHTML=''; nd.style.display='none'; }
+    function pos(e){ var x=0,y=0,w=e.offsetWidth,h=e.offsetHeight; while(e&&e!==card){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent} return {x:x,y:y,w:w,h:h} }
+    function sew(){
+      clear(); if(end.classList.contains('zero')||!end.textContent) return;
+      var s=pos(stem), e=pos(end), y=e.y+e.h+3, x0=e.x-Math.min(34,s.w*.4), x1=e.x+Math.max(e.w,16)+5, n=Math.max(4,Math.round((x1-x0)/13)), w=(x1-x0)/n, S=[];
+      for(var i=0;i<n;i++) S.push(mk('path',{'class':'st',d:'M'+(x0+i*w)+' '+y+' l'+(w*.58)+' '+(i%2?1.5:-1.5)},g));
+      [0,1].forEach(function(k){ S.push(mk('path',{'class':'st',d:'M'+(e.x-6)+' '+(e.y+e.h*(.42+k*.3))+' l11 -7'},g)) });
+      if(!A) return;
+      nd.style.display=''; S.forEach(function(p){var l=p.getTotalLength();G.set(p,{strokeDasharray:l,strokeDashoffset:l+1,opacity:0})});
+      tl=G.timeline({delay:.45}); G.set(nd,{x:x0-60,y:y-46,rotation:38,opacity:0});
+      tl.to(nd,{x:x0,y:y,rotation:0,opacity:1,duration:.4,ease:'power2.out'});
+      for(i=0;i<n;i++) tl.to(nd,{x:x0+(i+1)*w,duration:.13,ease:'power1.inOut'}).to(nd,{y:y+(i%2?0:5),rotation:i%2?-7:8,duration:.13},'<').to(S[i],{opacity:1,strokeDashoffset:0,duration:.12},'<');
+      tl.to(nd,{x:e.x+8,y:e.y+e.h*.42-6,rotation:-34,duration:.28,ease:'power2.inOut'}).to(S[n],{opacity:1,strokeDashoffset:0,duration:.15}).to(nd,{y:'+='+e.h*.3,duration:.16}).to(S[n+1],{opacity:1,strokeDashoffset:0,duration:.15})
+        .to(nd,{x:'+=120',y:'-=70',opacity:0,duration:.5,ease:'power2.in'}).fromTo([stem,end],{y:0},{y:-3,duration:.12,yoyo:true,repeat:1},'<');
+    }
+    var was=end.classList.contains('hide');
+    new MutationObserver(function(){ var h=end.classList.contains('hide'); if(h){clear();was=true} else if(was){was=false; setTimeout(sew,calm?0:380)} }).observe(end,{attributes:true,attributeFilter:['class']});
+    if(!was) setTimeout(sew,300);
+    addEventListener('resize',function(){ if(!end.classList.contains('hide')){ sew(); if(tl) tl.progress(1);} });
+  })();
+
+  if(!A||!ST) return;
+  /* photos: patch and rolls drift a little, polaroids swing on tap */
+  G.fromTo('.patch',{y:26,rotation:-9},{y:-14,rotation:5,ease:'none',scrollTrigger:{trigger:'.patch',start:'top bottom',end:'bottom top',scrub:true}});
+  $$('.pol').forEach(function(p){ p.addEventListener('pointerdown',function(e){var b=p.getBoundingClientRect(),k=(e.clientX-b.left)/b.width-.5; G.fromTo(p,{transformOrigin:'50% 0%',rotation:k*16},{rotation:0,duration:1.4,ease:'elastic.out(1,.3)'})}); });
+  }
+  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
+})();
+</script>
 </body>
 </html>
